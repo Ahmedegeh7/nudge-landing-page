@@ -1,1037 +1,871 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nudge</title>
-<meta name="description" content="Nudge answers missed and after-hours calls for HVAC, plumbing, and trade businesses with an instant text-back and booking link — live in 14 days. Free Hours & Revenue Leak Review, no pitch.">
-<meta property="og:title" content="Nudge — Every missed call is a job for your competitor.">
-<meta property="og:description" content="Instant text-back on missed and after-hours calls, live in 14 days. Built for HVAC, plumbing, and the trades that run on phone and dispatch.">
+<title>Nudge — Missed-Call Recovery &amp; Workflow Automation</title>
+<meta name="description" content="Nudge answers missed and after-hours calls with an instant text-back and booking link, live in about 14 days. Built from real workflow audits across HVAC, plumbing, auto repair, and other US service businesses.">
+<meta property="og:title" content="Nudge — Every missed call is a job you just handed to your competitor.">
+<meta property="og:description" content="Instant text-back on missed and after-hours calls, live in about 14 days. Built for US trades and local service businesses.">
 <meta property="og:type" content="website">
-<link rel="icon" type="image/png" href="data:image/png;base64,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">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ff8a4c'/%3E%3Ctext x='16' y='23' font-family='Arial,Helvetica,sans-serif' font-size='19' font-weight='800' fill='%23141414' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
 <style>
+  /* ---------------------------------------------------------------
+     DESIGN PLAN
+     Layout: mirrors the reference site's skeleton — hero, trust strip,
+     four alternating framework blocks (each copy+device-mock pair),
+     a command-center dashboard, a compact growth/advanced grid,
+     process, six-card benefits, FAQ, closing CTA, footer.
+     Color — warm near-black ground, bone-white text, one warm signal
+     accent (amber) for the "answered" state, one cool accent (teal)
+     reserved strictly for chart/data ink so it never competes with
+     the brand accent.
+     Type — Sora (display) paired with Inter (body/data, tabular nums
+     wherever digits sit in a column).
+  ----------------------------------------------------------------- */
   :root{
-    --paper:#FAFAFC;
-    --surface:#FFFFFF;
-    --surface-2:#F1F1F6;
-    --ink:#13141B;
-    --ink-soft:#63667A;
-    --accent:#5B57F0;
-    --accent-2:#8B5CF6;
-    --accent-fg:#FFFFFF;
-    --deep:#0A0B12;
-    --deep-soft:#171825;
-    --deep-fg:#F3F3F8;
-    --deep-fg-soft:#9598AC;
-    --border:rgba(15,17,25,0.10);
-    --border-strong:rgba(15,17,25,0.18);
-    --shadow-card:0 1px 2px rgba(15,17,25,0.04), 0 10px 30px -14px rgba(15,17,25,0.18);
-    --shadow-pop:0 8px 20px -8px rgba(15,17,25,0.18);
-    --glow:0 10px 28px -8px rgba(91,87,240,0.35);
+    --bg:#0c0c0d;
+    --bg-raised:#17171a;
+    --bg-raised-2:#1e1e22;
+    --line:#2a2a2f;
+    --fg:#f3f1ec;
+    --fg-muted:#9b9a97;
+    --fg-faint:#6b6a68;
+    --accent:#ff8a4c;
+    --accent-dim:#5a3d2a;
+    --data:#5ec8c0;
+    --good:#6fcf97;
+    --warn:#e0b341;
+    --card-border: rgba(243,241,236,0.08);
+    --font-display:'Sora', 'Segoe UI', system-ui, sans-serif;
+    --font-body:'Inter', 'Segoe UI', system-ui, sans-serif;
+    color-scheme: dark;
   }
-  @media (prefers-color-scheme: dark){
-    :root:not([data-theme="light"]){
-      --paper:#0A0B10;
-      --surface:#13141C;
-      --surface-2:#1A1C27;
-      --ink:#F3F4F8;
-      --ink-soft:#8D90A6;
-      --accent:#7C7FF5;
-      --accent-2:#B18CFF;
-      --accent-fg:#0A0B10;
-      --deep:#08090E;
-      --deep-soft:#15161F;
-      --deep-fg:#F3F4F8;
-      --deep-fg-soft:#8D90A6;
-      --border:rgba(255,255,255,0.09);
-      --border-strong:rgba(255,255,255,0.18);
-      --shadow-card:0 1px 0 rgba(255,255,255,0.05) inset, 0 16px 40px -16px rgba(0,0,0,0.65);
-      --shadow-pop:0 10px 26px -8px rgba(0,0,0,0.55);
-      --glow:0 12px 30px -8px rgba(124,127,245,0.45);
+  @media (prefers-color-scheme: light){
+    :root:not([data-theme="dark"]){
+      --bg:#0c0c0d; --bg-raised:#17171a; --bg-raised-2:#1e1e22;
+      --line:#2a2a2f; --fg:#f3f1ec; --fg-muted:#9b9a97; --fg-faint:#6b6a68;
+      color-scheme: dark;
     }
   }
-  :root[data-theme="dark"]{
-    --paper:#0A0B10;
-    --surface:#13141C;
-    --surface-2:#1A1C27;
-    --ink:#F3F4F8;
-    --ink-soft:#8D90A6;
-    --accent:#7C7FF5;
-    --accent-2:#B18CFF;
-    --accent-fg:#0A0B10;
-    --deep:#08090E;
-    --deep-soft:#15161F;
-    --deep-fg:#F3F4F8;
-    --deep-fg-soft:#8D90A6;
-    --border:rgba(255,255,255,0.09);
-    --border-strong:rgba(255,255,255,0.18);
-    --shadow-card:0 1px 0 rgba(255,255,255,0.05) inset, 0 16px 40px -16px rgba(0,0,0,0.65);
-    --shadow-pop:0 10px 26px -8px rgba(0,0,0,0.55);
-    --glow:0 12px 30px -8px rgba(124,127,245,0.45);
+  :root[data-theme="light"]{
+    --bg:#0c0c0d; --bg-raised:#17171a; --bg-raised-2:#1e1e22;
+    --line:#2a2a2f; --fg:#f3f1ec; --fg-muted:#9b9a97; --fg-faint:#6b6a68;
+    color-scheme: dark;
   }
+  /* Single dark world, by choice — every color set explicitly above. */
 
-  *{ box-sizing:border-box; }
-  html{ text-size-adjust:100%; }
+  *{box-sizing:border-box;}
   body{
-    margin:0;
-    background:var(--paper);
-    color:var(--ink);
-    font-family:"Manrope", "Segoe UI", sans-serif;
-    padding-inline:20px;
-    -webkit-font-smoothing:antialiased;
+    background:var(--bg); color:var(--fg);
+    font-family:var(--font-body);
+    font-size:16px; line-height:1.55;
+    padding-left:max(16px, env(safe-area-inset-left,0px));
+    padding-right:max(16px, env(safe-area-inset-right,0px));
   }
-  body::before{
-    content:"";
-    position:fixed; inset:0; z-index:-1;
-    background:
-      radial-gradient(720px 480px at 10% -8%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 60%),
-      radial-gradient(640px 480px at 104% 4%, color-mix(in srgb, var(--accent-2) 18%, transparent), transparent 58%);
-    pointer-events:none;
-  }
+  h1,h2,h3{ font-family:var(--font-display); text-wrap:balance; margin:0; letter-spacing:-0.01em; }
+  p{ margin:0; }
   a{ color:inherit; }
-  img{ max-width:100%; }
-  ::selection{ background:var(--accent); color:var(--accent-fg); }
-
-  .wrap{ max-width:1120px; margin:0 auto; }
-  .bleed{ margin-inline:-20px; }
-
-  h1,h2,h3{
-    font-family:"Instrument Sans", "Segoe UI", sans-serif;
-    text-wrap:balance;
-    margin:0;
-    line-height:1.06;
-    letter-spacing:-0.02em;
-  }
-  h1,h2{ font-weight:700; }
-  h3{ font-weight:600; }
-
+  .wrap{ max-width:1180px; margin:0 auto; }
+  section{ padding-block: clamp(56px,9vw,112px); border-bottom:1px solid var(--line); }
+  section:last-of-type{ border-bottom:none; }
   .eyebrow{
-    font-family:"JetBrains Mono", monospace;
-    font-size:0.72rem;
-    letter-spacing:0.12em;
-    text-transform:uppercase;
-    color:var(--ink-soft);
-    font-weight:500;
-  }
-
-  .hard{
-    background:var(--surface);
-    border:1px solid var(--border);
-    border-radius:20px;
-    box-shadow:var(--shadow-card);
-  }
-
-  /* ---- nav ---- */
-  .navbar{
-    position:sticky; top:16px; z-index:40;
-    padding-top:16px;
-    display:flex; justify-content:center;
-  }
-  nav.pill{
-    width:100%;
-    max-width:1120px;
-    background:color-mix(in srgb, var(--surface) 78%, transparent);
-    backdrop-filter:blur(18px) saturate(160%);
-    -webkit-backdrop-filter:blur(18px) saturate(160%);
-    border:1px solid var(--border);
-    border-radius:999px;
-    box-shadow:var(--shadow-pop);
-    padding:9px 10px 9px 18px;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    gap:14px;
-  }
-  .nav-brand{ display:flex; align-items:center; gap:9px; }
-  .brand-mark{
-    width:26px; height:26px; border-radius:8px; flex:none;
-    display:flex; align-items:center; justify-content:center;
-    background:linear-gradient(135deg,var(--accent),var(--accent-2));
-    color:var(--accent-fg); font-family:"Instrument Sans",sans-serif; font-weight:700; font-size:0.92rem;
-  }
-  .brand-mark.sm{ width:20px; height:20px; border-radius:6px; font-size:0.74rem; }
-  .brand-word{ font-family:"Instrument Sans",sans-serif; font-weight:700; font-size:1.05rem; color:var(--ink); letter-spacing:-0.01em; }
-  .brand-word.sm{ font-size:0.92rem; }
-  .nav-brand .sub{
-    font-family:"JetBrains Mono", monospace;
-    font-size:0.62rem;
-    color:var(--ink-soft);
-    letter-spacing:0.03em;
-    white-space:nowrap;
-  }
-  .nav-links{
-    display:flex; align-items:center; gap:22px;
-    font-size:0.86rem; font-weight:500;
-  }
-  .nav-links a{ text-decoration:none; }
-  .nav-links a:hover{ color:var(--accent); }
-  .nav-cta{
-    font-family:"Instrument Sans", sans-serif;
-    font-weight:600; font-size:0.86rem;
-    letter-spacing:-0.01em;
-    background:linear-gradient(135deg, var(--accent), var(--accent-2));
-    color:var(--accent-fg);
-    border:none;
-    border-radius:999px;
-    padding:10px 20px;
-    text-decoration:none;
-    white-space:nowrap;
-    box-shadow:var(--glow);
-    transition:transform 0.15s ease, box-shadow 0.15s ease;
-  }
-  .nav-cta:hover{ transform:translateY(-1px); box-shadow:0 14px 32px -8px rgba(124,127,245,0.5); }
-  .nav-toggle{
-    display:none;
-    flex-direction:column; justify-content:center; gap:5px;
-    width:34px; height:34px; padding:0;
-    background:none; border:none; cursor:pointer; flex-shrink:0;
-  }
-  .nav-toggle span{
-    display:block; width:100%; height:2px;
-    background:var(--ink); border-radius:2px;
-  }
-  @media (max-width:760px){
-    nav.pill{ position:relative; flex-wrap:wrap; }
-    .nav-toggle{ display:flex; }
-    .nav-links{
-      display:none;
-      position:absolute; top:calc(100% + 10px); left:0; right:0;
-      flex-direction:column; align-items:stretch; gap:2px;
-      background:var(--surface); border:1px solid var(--border);
-      border-radius:20px; box-shadow:var(--shadow-card);
-      padding:10px 18px; z-index:41;
-    }
-    .nav-links.open{ display:flex; }
-    .nav-links a{ padding:10px 0; border-top:1px solid var(--border); }
-    .nav-links a:first-child{ border-top:none; }
-  }
-  @media (max-width:480px){
-    .nav-brand .sub{ display:none; }
-  }
-
-  /* ---- hero ---- */
-  .hero{
-    padding-block:56px 40px;
-    display:grid;
-    grid-template-columns:1.35fr 1fr;
-    gap:36px;
-    align-items:center;
-  }
-  .hero-eyebrow-row{ display:flex; gap:10px; flex-wrap:wrap; margin-bottom:18px; }
-  .chip{
-    display:inline-flex; align-items:center; gap:6px;
-    font-family:"JetBrains Mono", monospace;
-    font-size:0.68rem; font-weight:500; letter-spacing:0.05em; text-transform:uppercase;
-    padding:6px 12px;
-    border:1px solid var(--border-strong);
-    border-radius:999px;
-    color:var(--ink-soft);
-    background:var(--surface);
-  }
-  .hero h1{
-    font-size:clamp(2.3rem, 4.4vw, 3.4rem);
-  }
-  .hero h1 .line2{
-    background:linear-gradient(135deg, var(--accent), var(--accent-2));
-    -webkit-background-clip:text; background-clip:text; color:transparent;
-  }
-  .hero-sub{
-    max-width:54ch;
-    font-size:1.06rem;
-    line-height:1.6;
-    color:var(--ink-soft);
-    margin-top:18px;
-  }
-  .hero-row{
-    display:flex; gap:14px; flex-wrap:wrap; align-items:center;
-    margin-top:26px;
-  }
-  .btn{
     display:inline-flex; align-items:center; gap:8px;
-    font-family:"Instrument Sans", sans-serif;
-    font-weight:600; letter-spacing:-0.01em;
-    font-size:0.94rem;
-    padding:14px 26px;
-    border:none;
-    border-radius:999px;
-    background:linear-gradient(135deg, var(--accent), var(--accent-2));
-    color:var(--accent-fg);
-    text-decoration:none;
-    box-shadow:var(--glow);
-    transition:transform 0.15s ease, box-shadow 0.15s ease;
-    cursor:pointer;
+    font-size:12.5px; font-weight:600; letter-spacing:.06em; text-transform:uppercase;
+    color:var(--fg-muted); background:var(--bg-raised); border:1px solid var(--card-border);
+    padding:7px 14px; border-radius:999px;
   }
-  .btn:hover{ transform:translateY(-2px); box-shadow:0 16px 36px -8px rgba(124,127,245,0.5); }
-  .btn.ghost{
-    background:var(--surface);
-    color:var(--ink);
-    border:1px solid var(--border-strong);
-    box-shadow:var(--shadow-card);
+  .eyebrow .dot{ width:6px; height:6px; border-radius:50%; background:var(--accent); flex:none; }
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:8px;
+    font-family:var(--font-body); font-weight:600; font-size:15px;
+    padding:13px 24px; border-radius:999px; border:1px solid transparent;
+    text-decoration:none; cursor:pointer; white-space:nowrap;
   }
-  .btn.ghost:hover{ transform:translateY(-2px); border-color:var(--accent); }
+  .btn-primary{ background:var(--fg); color:#141414; }
+  .btn-primary:hover{ background:#dcdad3; }
+  .btn-ghost{ background:transparent; color:var(--fg); border-color:var(--line); }
+  .btn-ghost:hover{ border-color:var(--fg-muted); }
+  .btn-sm{ padding:9px 16px; font-size:13.5px; }
 
-  /* ---- hero phone demo ---- */
-  .hero-phone-card{
-    background:var(--surface);
-    padding:22px 20px 24px;
-    display:flex; flex-direction:column; align-items:center; gap:14px;
+  header.nav{
+    position:sticky; top:env(safe-area-inset-top,0px); z-index:40;
+    background:rgba(12,12,13,0.82); backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
   }
-  .hero-phone-card .eyebrow{ align-self:flex-start; }
-  .phone{
-    background:#05060A;
-    border-radius:26px;
-    padding:12px;
-    width:100%;
-    max-width:260px;
-    box-shadow:0 30px 60px -20px rgba(0,0,0,0.5), 0 0 0 1px rgba(255,255,255,0.06);
+  .nav-inner{ max-width:1180px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; padding-block:14px; gap:16px; }
+  .brand{ display:flex; align-items:center; gap:9px; font-family:var(--font-display); font-weight:700; font-size:18px; }
+  .brand .mark{
+    width:28px; height:28px; border-radius:8px; background:var(--accent); color:#141414;
+    display:flex; align-items:center; justify-content:center; font-weight:800; font-size:15px; flex:none;
   }
-  .phone-screen{
-    background:#F4F5FA;
-    border-radius:16px;
-    padding:14px 12px;
-    display:flex; flex-direction:column; gap:9px;
-    min-height:300px;
-  }
-  .phone-meta{ font-family:"JetBrains Mono",monospace; font-size:0.6rem; color:#8A8DA2; text-align:center; margin-bottom:2px; }
-  .bubble{
-    max-width:84%;
-    padding:9px 12px;
-    border-radius:14px;
-    font-size:0.8rem;
-    line-height:1.4;
-  }
-  .bubble.them{ background:#fff; color:#14151B; border:1px solid rgba(15,17,25,0.08); align-self:flex-start; border-bottom-left-radius:3px; }
-  .bubble.us{ background:linear-gradient(135deg, var(--accent), var(--accent-2)); color:#fff; align-self:flex-end; border-bottom-right-radius:3px; }
-  .bubble-time{ font-family:"JetBrains Mono",monospace; font-size:0.6rem; color:#8A8DA2; align-self:flex-end; margin-top:-3px; }
-  .hero-phone-caption{ font-size:0.82rem; color:var(--ink-soft); text-align:center; }
-  .hero-phone-caption b{ color:var(--ink); }
+  nav.links{ display:flex; gap:26px; font-size:14.5px; color:var(--fg-muted); }
+  nav.links a:hover{ color:var(--fg); }
+  @media (max-width:760px){ nav.links{ display:none; } }
 
-  @media (max-width:860px){
-    .hero{ grid-template-columns:1fr; }
-  }
+  /* ---------- hero ---------- */
+  .hero{ padding-top:clamp(64px,10vw,104px); text-align:center; }
+  .hero .inner{ max-width:760px; margin:0 auto; display:flex; flex-direction:column; align-items:center; }
+  .hero h1{ font-size:clamp(34px,5.4vw,58px); line-height:1.05; margin-top:20px; }
+  .hero .sub{ font-size:17px; color:var(--fg-muted); max-width:52ch; margin-top:18px; }
+  .hero .ctas{ display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin-top:28px; }
+  .hero .microcopy{ margin-top:14px; font-size:13px; color:var(--fg-faint); }
 
-  /* ---- industries marquee ---- */
-  .marquee-band{
-    padding-block:22px;
-    border-block:1px solid var(--border);
+  /* signal-dot hero graphic */
+  .signal-sphere{
+    width:min(280px,60vw); aspect-ratio:1; margin:56px auto 0; position:relative;
+    background-image:radial-gradient(circle, var(--fg) 1.4px, transparent 1.6px);
+    background-size:13px 13px;
+    -webkit-mask-image:radial-gradient(circle, #000 55%, transparent 78%);
+            mask-image:radial-gradient(circle, #000 55%, transparent 78%);
+    opacity:.55; animation:pulse 4.5s ease-in-out infinite;
   }
-  .marquee-label{
-    text-align:center; margin-bottom:16px;
-  }
-  .marquee{ overflow:hidden; white-space:nowrap; }
-  .marquee-track{
-    display:inline-flex; gap:12px;
-    animation:scroll 32s linear infinite;
-  }
-  @keyframes scroll{ from{ transform:translateX(0); } to{ transform:translateX(-50%); } }
-  @media (prefers-reduced-motion: reduce){ .marquee-track{ animation:none; } }
-  .trade-chip{
-    font-family:"JetBrains Mono", monospace;
-    font-size:0.82rem; font-weight:500;
-    padding:9px 16px;
-    border:1px solid var(--border);
-    border-radius:999px;
-    background:var(--surface);
-    white-space:nowrap;
-  }
-  .trade-chip.primary{ border-color:var(--accent); color:var(--accent); font-weight:600; }
+  @keyframes pulse{ 0%,100%{ opacity:.4; transform:scale(1); } 50%{ opacity:.7; transform:scale(1.03); } }
+  @media (prefers-reduced-motion: reduce){ .signal-sphere{ animation:none; opacity:.55; } }
 
-  /* ---- section shells ---- */
-  section{ padding-block:56px; }
-  .section-head{ max-width:640px; margin-bottom:30px; }
-  .section-head h2{ font-size:clamp(1.7rem, 3.6vw, 2.5rem); margin-top:8px; }
-  .section-head p{ color:var(--ink-soft); font-size:1rem; line-height:1.55; margin-top:12px; }
+  /* trust strip */
+  .strip-label{ text-align:center; font-size:13px; color:var(--fg-faint); margin-bottom:20px; }
+  .chips{ display:flex; flex-wrap:wrap; justify-content:center; gap:10px; }
+  .chip{ font-size:13px; color:var(--fg-muted); border:1px solid var(--line); border-radius:999px; padding:7px 14px; background:var(--bg-raised); transition:border-color .18s ease, color .18s ease, transform .18s ease; }
+  .chip:hover{ border-color:var(--accent); color:var(--fg); transform:translateY(-1px); }
+
+  .section-head{ max-width:640px; margin-bottom:44px; }
   .section-head.center{ margin-inline:auto; text-align:center; }
+  .section-head h2{ font-size:clamp(26px,3.2vw,38px); margin-top:14px; }
+  .section-head p{ color:var(--fg-muted); margin-top:12px; font-size:15.5px; }
 
-  /* ---- why cards ---- */
-  .why-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
-  .why-card{ background:var(--surface); padding:24px 20px; display:flex; flex-direction:column; gap:10px; }
-  .why-icon{ width:32px; height:32px; display:flex; align-items:center; justify-content:center; color:var(--accent); }
-  .why-card h3{ font-size:1.02rem; }
-  .why-card p{ font-size:0.88rem; line-height:1.5; color:var(--ink-soft); margin:0; }
-  @media (max-width:920px){ .why-grid{ grid-template-columns:1fr 1fr; } }
-  @media (max-width:560px){ .why-grid{ grid-template-columns:1fr; } }
+  /* ---------- framework blocks (alternating) ---------- */
+  .fw-block{ display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center; }
+  .fw-block + .fw-block{ margin-top:clamp(56px,8vw,96px); }
+  .fw-block.rev{ direction:rtl; }
+  .fw-block.rev > *{ direction:ltr; }
+  @media (max-width:860px){ .fw-block, .fw-block.rev{ grid-template-columns:1fr; direction:ltr; } }
+  .fw-tag{ color:var(--accent); font-weight:600; font-size:13px; letter-spacing:.04em; text-transform:uppercase; }
+  .fw-block h3{ font-size:clamp(21px,2.6vw,28px); margin-top:10px; max-width:16ch; }
+  .fw-feat{ display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:26px; }
+  @media (max-width:480px){ .fw-feat{ grid-template-columns:1fr; } }
+  .fw-feat .f h4{ font-size:14.5px; font-weight:600; display:flex; align-items:center; gap:8px; }
+  .fw-feat .f p{ font-size:13.5px; color:var(--fg-muted); margin-top:6px; }
+  .fw-price-row{ display:flex; align-items:center; gap:14px; margin-top:26px; flex-wrap:wrap; }
+  .fw-price-row .amt{ font-family:var(--font-display); font-size:22px; font-variant-numeric:tabular-nums; }
+  .fw-price-row .unit{ font-size:12.5px; color:var(--fg-faint); }
 
-  /* ---- offer ---- */
-  .offer-wrap{ position:relative; }
-  .offer-ribbon{
-    position:absolute; top:-13px; left:24px;
-    background:linear-gradient(135deg, var(--accent), var(--accent-2)); color:var(--accent-fg);
-    font-family:"JetBrains Mono",monospace; font-weight:600;
-    font-size:0.66rem; letter-spacing:0.05em; text-transform:uppercase;
-    padding:6px 14px; border-radius:999px; box-shadow:var(--glow); z-index:2;
+  .fw-media{
+    background:linear-gradient(160deg, #241a12 0%, var(--bg-raised) 55%, var(--bg-raised-2) 100%);
+    border:1px solid var(--card-border); border-radius:24px; padding:22px;
+    box-shadow:0 30px 80px -30px rgba(0,0,0,0.55); min-height:260px;
+    transition:border-color .22s ease, transform .22s ease, box-shadow .22s ease;
   }
-  .offer-card{
-    background:var(--surface);
-    border:1px solid var(--accent);
-    padding:34px 30px;
-    display:grid;
-    grid-template-columns:1.2fr 1fr;
-    gap:34px;
-    align-items:center;
+  .fw-media:hover{
+    border-color:rgba(255,138,76,0.3); transform:translateY(-3px);
+    box-shadow:0 36px 90px -28px rgba(0,0,0,0.6);
   }
-  .offer-card h3{ font-size:1.5rem; margin-bottom:4px; }
-  .offer-list{ list-style:none; margin:18px 0; padding:0; display:flex; flex-direction:column; gap:11px; }
-  .offer-list li{ display:flex; gap:10px; align-items:flex-start; font-size:0.94rem; line-height:1.5; }
-  .mark{ flex:none; width:20px; height:20px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:0.72rem; font-weight:700; margin-top:1px; }
-  .mark.ok{ background:linear-gradient(135deg, var(--accent), var(--accent-2)); color:var(--accent-fg); }
-  .mark.x{ background:var(--surface-2); color:var(--ink-soft); }
-  .offer-side{ background:var(--surface-2); border-radius:16px; padding:26px 22px; text-align:center; }
-  .offer-price{ font-family:"Instrument Sans",sans-serif; font-weight:700; font-size:2rem; margin-top:6px; }
-  .offer-price .per{ font-size:0.94rem; font-weight:500; color:var(--ink-soft); }
-  .offer-side .fine{ font-size:0.82rem; color:var(--ink-soft); margin-top:14px; line-height:1.5; }
-  @media (max-width:820px){ .offer-card{ grid-template-columns:1fr; } }
+  .device-head{ display:flex; justify-content:space-between; align-items:center; font-size:12px; color:var(--fg-faint); margin-bottom:14px;}
+  .device-head b{ color:var(--fg); font-weight:600; }
+  .bubble{ background:var(--bg-raised-2); border:1px solid var(--card-border); border-radius:14px; padding:11px 13px; font-size:13.5px; margin-bottom:9px; max-width:88%; }
+  .bubble.out{ margin-left:auto; background:var(--accent-dim); border-color:rgba(255,138,76,.35); }
+  .signal-row{ display:flex; align-items:center; gap:10px; margin-top:14px; padding-top:13px; border-top:1px dashed var(--line); }
+  .signal-row .txt{ font-size:12px; color:var(--fg-muted); }
+  .signal-row .txt b{ color:var(--good); font-weight:600; }
 
-  /* ---- ROI calculator ---- */
-  .roi-card{ background:var(--surface); padding:30px 28px; display:grid; grid-template-columns:1.1fr 0.9fr; gap:32px; align-items:center; }
-  .roi-field{ margin-bottom:20px; }
-  .roi-field:last-child{ margin-bottom:0; }
-  .roi-field-label{ display:flex; justify-content:space-between; font-family:"JetBrains Mono",monospace; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.05em; color:var(--ink-soft); margin-bottom:8px; }
-  .roi-field-label .val{ color:var(--accent); font-weight:600; }
-  .roi-field input[type=range]{ width:100%; accent-color:var(--accent); }
-  .roi-output{ display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; background:var(--surface-2); border-radius:18px; padding:28px 20px; gap:6px; }
-  .roi-output .roi-big{ font-family:"Instrument Sans",sans-serif; font-weight:700; font-size:2.5rem; background:linear-gradient(135deg,var(--accent),var(--accent-2)); -webkit-background-clip:text; background-clip:text; color:transparent; }
-  .roi-output .roi-label{ font-family:"JetBrains Mono",monospace; font-size:0.7rem; text-transform:uppercase; letter-spacing:0.06em; color:var(--ink-soft); }
-  .roi-output .roi-sub{ font-size:0.86rem; color:var(--ink-soft); margin-top:10px; }
-  @media (max-width:820px){ .roi-card{ grid-template-columns:1fr; } }
+  /* replay control, shared by the device mockups */
+  .replay-btn{
+    display:inline-flex; align-items:center; gap:6px; background:none; border:1px solid var(--line);
+    color:var(--fg-muted); border-radius:999px; padding:4px 11px 4px 9px; font-size:11.5px; font-weight:600;
+    cursor:pointer; transition:border-color .18s ease, color .18s ease;
+  }
+  .replay-btn:hover{ border-color:var(--accent); color:var(--fg); }
+  .replay-btn svg{ transition:transform .4s ease; }
+  .replay-btn.spin svg{ transform:rotate(360deg); }
 
-  /* ---- problem / fix ---- */
-  .compare{
-    display:grid; grid-template-columns:1fr 1fr; gap:22px;
-  }
-  .compare-card{
-    background:var(--surface);
-    padding:26px 24px;
-  }
-  .compare-card h3{
-    font-size:1.2rem;
-    margin-bottom:16px;
-  }
-  .compare-row{
-    display:flex; gap:10px; align-items:flex-start;
-    padding-block:9px;
-    font-size:0.94rem; line-height:1.4;
-    border-top:1px solid var(--border);
-  }
-  .compare-row:first-of-type{ border-top:none; }
-  .compare-card.fix{ border:1px solid var(--accent); }
-  @media (max-width:760px){ .compare{ grid-template-columns:1fr; } }
+  /* typing indicator */
+  .typing{ display:inline-flex; gap:4px; background:var(--bg-raised-2); border:1px solid var(--card-border); border-radius:14px; padding:11px 14px; margin-bottom:9px; }
+  .typing span{ width:6px; height:6px; border-radius:50%; background:var(--fg-faint); animation:typingDot 1.1s ease-in-out infinite; }
+  .typing span:nth-child(2){ animation-delay:.15s; }
+  .typing span:nth-child(3){ animation-delay:.3s; }
+  @keyframes typingDot{ 0%,60%,100%{ opacity:.3; transform:translateY(0); } 30%{ opacity:1; transform:translateY(-2px); } }
 
-  /* ---- deep section ---- */
-  .deep-shell{
-    background:
-      radial-gradient(900px 520px at 12% 0%, color-mix(in srgb, var(--accent) 24%, transparent), transparent 62%),
-      radial-gradient(760px 520px at 100% 30%, color-mix(in srgb, var(--accent-2) 18%, transparent), transparent 58%),
-      var(--deep);
-    color:var(--deep-fg);
-    border-radius:40px 40px 0 0;
-    box-shadow:0 1px 0 rgba(255,255,255,0.08) inset;
-    margin-top:20px;
+  /* mini chat composer, inside the Customer Service Automation mockup */
+  .chat-compose{ display:flex; gap:8px; margin-top:12px; padding-top:12px; border-top:1px dashed var(--line); }
+  .chat-compose input{
+    flex:1; min-width:0; background:var(--bg-raised-2); border:1px solid var(--card-border); border-radius:999px;
+    padding:10px 14px; font:13.5px var(--font-body); color:var(--fg); outline:none; transition:border-color .18s ease;
   }
-  .deep-shell .section-head p{ color:var(--deep-fg-soft); }
-  .deep-shell .eyebrow{ color:var(--deep-fg-soft); }
-  .deep-shell h2{ color:var(--deep-fg); }
+  .chat-compose input:focus{ border-color:var(--accent); }
+  .chat-compose input::placeholder{ color:var(--fg-faint); }
+  .chat-compose button{
+    flex:none; width:38px; height:38px; border-radius:50%; border:none; background:var(--accent); color:#141414;
+    display:flex; align-items:center; justify-content:center; cursor:pointer; transition:background .18s ease, transform .18s ease;
+  }
+  .chat-compose button:hover{ background:#ffa06c; transform:scale(1.05); }
+  .chat-compose button:active{ transform:scale(.95); }
+  .chat-scroll{ max-height:230px; overflow-y:auto; scrollbar-width:thin; }
 
-  .svc-grid{
-    display:grid; grid-template-columns:repeat(3,1fr); gap:16px;
+  /* week toggle, inside the Weekly Report Dashboard mockup */
+  .week-toggle{ display:inline-flex; background:var(--bg-raised-2); border:1px solid var(--card-border); border-radius:999px; padding:3px; margin-bottom:14px; gap:2px; }
+  .week-toggle button{
+    border:none; background:none; color:var(--fg-muted); font:600 12px var(--font-body); padding:6px 13px; border-radius:999px; cursor:pointer;
+    transition:background .18s ease, color .18s ease;
   }
-  .svc{
-    background:var(--deep-soft);
-    border:1px solid rgba(255,255,255,0.07);
-    border-radius:16px;
-    padding:20px 18px;
-    display:flex; flex-direction:column; gap:10px;
-  }
-  .svc.advanced{ background:transparent; border:1px dashed rgba(255,255,255,0.16); }
-  .svc.growth{ background:var(--deep-soft); border:1px solid color-mix(in srgb, var(--accent) 45%, transparent); }
-  .svc-icon{
-    width:34px; height:34px;
-    display:flex; align-items:center; justify-content:center;
-    color:var(--accent);
-  }
-  .svc h3{ font-size:1.02rem; color:var(--deep-fg); }
-  .svc p{ font-size:0.86rem; line-height:1.5; color:var(--deep-fg-soft); margin:0; }
-  .svc .tag{
-    font-family:"JetBrains Mono",monospace; font-size:0.64rem; letter-spacing:0.08em;
-    text-transform:uppercase; color:var(--accent); font-weight:600;
-  }
-  @media (max-width:900px){ .svc-grid{ grid-template-columns:1fr 1fr; } }
-  @media (max-width:560px){ .svc-grid{ grid-template-columns:1fr; } }
+  .week-toggle button.active{ background:var(--accent); color:#141414; }
+  .week-toggle button:not(.active):hover{ color:var(--fg); }
+  .stat-tile .v{ transition:opacity .15s ease; }
 
-  /* ---- how it works ---- */
-  .steps{
-    display:grid; grid-template-columns:repeat(3,1fr); gap:22px;
-  }
-  .step{
-    background:var(--surface);
-    padding:24px 20px;
-    display:flex; flex-direction:column; gap:10px;
-  }
-  .step-num{
-    font-family:"Instrument Sans",sans-serif; font-weight:700; font-size:2.3rem;
-    background:linear-gradient(135deg, var(--accent), var(--accent-2));
-    -webkit-background-clip:text; background-clip:text; color:transparent;
-    line-height:1;
-  }
-  .step h3{ font-size:1.08rem; }
-  .step p{ font-size:0.9rem; line-height:1.55; color:var(--ink-soft); margin:0; }
-  @media (max-width:820px){ .steps{ grid-template-columns:1fr; } }
+  /* quick-math mini calculator, tucked inside framework block 1 */
+  .quickmath{ background:var(--bg-raised); border:1px solid var(--card-border); border-radius:16px; padding:18px 20px; margin-top:24px; }
+  .quickmath .lbl{ font-size:12px; color:var(--fg-faint); text-transform:uppercase; letter-spacing:.04em; font-weight:600; }
+  .qm-row{ display:flex; align-items:center; gap:12px; margin-top:12px; }
+  .qm-row span{ font-size:13px; color:var(--fg-muted); min-width:128px; }
+  .qm-row b{ font-variant-numeric:tabular-nums; min-width:44px; text-align:right; }
+  input[type=range]{ width:100%; accent-color:var(--accent); }
+  .qm-out{ border-top:1px solid var(--line); margin-top:14px; padding-top:14px; display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; }
+  .qm-out .big{ font-family:var(--font-display); font-size:24px; color:var(--data); font-variant-numeric:tabular-nums; }
+  .qm-out .sub{ font-size:12.5px; color:var(--fg-muted); }
 
-  /* ---- design partner ---- */
-  .partner-card{
-    background:var(--surface);
-    border:1px solid var(--border);
-    padding:36px 30px;
-    text-align:center;
-    display:flex; flex-direction:column; align-items:center; gap:16px;
+  /* workflow node diagram */
+  .node-diagram{ position:relative; height:220px; }
+  .node{
+    position:absolute; background:var(--bg-raised-2); border:1px solid var(--card-border); border-radius:12px; padding:9px 13px;
+    font-size:12.5px; display:flex; align-items:center; gap:7px; cursor:pointer;
+    transition:border-color .18s ease, transform .18s ease;
   }
-  .partner-terms{ display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-top:6px; }
-  .partner-card p{ max-width:56ch; color:var(--ink-soft); line-height:1.6; }
+  .node.hub{ background:var(--accent); color:#141414; font-weight:700; border-color:transparent; }
+  .node:not(.hub):hover, .node:not(.hub).active{ border-color:var(--accent); transform:translateY(-2px); }
+  .node-line{ stroke:#2a2a2f; stroke-width:1.5; transition:stroke .18s ease, stroke-width .18s ease; }
+  .node-line.active{ stroke:var(--accent); stroke-width:2; }
+  .node-caption{ margin-top:12px; padding-top:12px; border-top:1px dashed var(--line); font-size:12.5px; color:var(--fg-muted); min-height:1.5em; }
+  .node-caption b{ color:var(--fg); font-weight:600; }
 
-  /* ---- founder ---- */
-  .founder{
-    display:grid; grid-template-columns:auto 1fr; gap:28px; align-items:start;
-    background:var(--surface);
-    padding:30px 28px;
-  }
-  .founder-avatar{
-    flex:none; width:84px; height:84px; border-radius:50%;
-    background:linear-gradient(135deg, var(--accent), var(--accent-2));
-    color:var(--accent-fg);
-    display:flex; align-items:center; justify-content:center;
-    font-family:"Instrument Sans",sans-serif; font-weight:700; font-size:1.7rem;
-  }
-  .founder-name{ font-family:"Instrument Sans",sans-serif; font-weight:700; font-size:1.3rem; }
-  .founder-role{
-    font-family:"JetBrains Mono",monospace; font-size:0.74rem; letter-spacing:0.05em;
-    text-transform:uppercase; color:var(--accent); font-weight:600; margin-top:2px;
-  }
-  .founder-bio{ margin-top:12px; font-size:0.96rem; line-height:1.6; color:var(--ink-soft); max-width:62ch; }
-  .founder-points{ display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
-  @media (max-width:600px){
-    .founder{ grid-template-columns:1fr; text-align:center; }
-    .founder-avatar{ margin-inline:auto; }
-    .founder-points{ justify-content:center; }
-  }
+  /* dashboard stat tiles */
+  .sample-tag{ font-size:11px; color:var(--fg-faint); text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; }
+  .stat-grid{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .stat-tile{ background:var(--bg-raised-2); border:1px solid var(--card-border); border-radius:12px; padding:14px; transition:border-color .18s ease; }
+  .stat-tile:hover{ border-color:rgba(94,200,192,0.4); }
+  .stat-tile .k{ font-size:11.5px; color:var(--fg-faint); }
+  .stat-tile .v{ font-family:var(--font-display); font-size:21px; margin-top:4px; font-variant-numeric:tabular-nums; }
+  .spark{ margin-top:16px; }
 
-  /* ---- FAQ ---- */
-  .faq{ display:flex; flex-direction:column; gap:12px; max-width:760px; }
-  .faq-item{
-    background:var(--surface);
-    padding:4px 22px;
-  }
-  .faq-item summary{
-    cursor:pointer;
-    list-style:none;
-    padding-block:16px;
-    display:flex; align-items:center; justify-content:space-between; gap:14px;
-    font-family:"Instrument Sans",sans-serif; font-weight:600; font-size:1rem;
-  }
-  .faq-item summary::-webkit-details-marker{ display:none; }
-  .faq-item summary .plus{
-    flex:none; width:24px; height:24px; border-radius:50%;
-    border:1px solid var(--border-strong);
-    display:flex; align-items:center; justify-content:center;
-    font-family:"JetBrains Mono",monospace; font-weight:600; font-size:1rem;
-    transition:transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
-  }
-  .faq-item[open] summary .plus{ transform:rotate(45deg); background:linear-gradient(135deg, var(--accent), var(--accent-2)); color:var(--accent-fg); border-color:transparent; }
-  .faq-item p{ margin:0 0 18px 0; font-size:0.92rem; line-height:1.6; color:var(--ink-soft); max-width:64ch; }
+  /* ---------- command center ---------- */
+  .cc-row{ display:grid; grid-template-columns:repeat(3,1fr); gap:28px; margin-top:8px; }
+  @media (max-width:760px){ .cc-row{ grid-template-columns:1fr; } }
+  .cc-item h4{ font-size:15.5px; font-weight:600; }
+  .cc-item p{ font-size:13.5px; color:var(--fg-muted); margin-top:8px; }
+  .cc-visual{ margin-top:40px; }
 
-  /* ---- pricing ---- */
-  .demo-link{
-    display:inline-flex; align-items:center; gap:4px; margin-top:5px;
-    font-family:"JetBrains Mono",monospace; font-size:0.74rem; font-weight:600;
-    color:var(--accent); text-decoration:none;
-  }
-  .demo-link:hover{ text-decoration:underline; }
-  .other-services{
-    background:var(--surface);
-    padding:6px 26px;
-  }
-  .other-row{
-    display:flex; justify-content:space-between; align-items:baseline;
-    gap:20px; flex-wrap:wrap;
-    padding-block:16px;
-    border-top:1px solid var(--border);
-    font-size:0.94rem;
-  }
-  .other-row:first-child{ border-top:none; }
-  .other-row .name{ font-weight:600; white-space:nowrap; }
-  .other-row .desc{ color:var(--ink-soft); font-size:0.88rem; text-align:right; flex:1; }
-  .price-foot{
-    padding:16px 4px 4px; font-size:0.82rem; color:var(--ink-soft);
-    line-height:1.5;
-  }
-  @media (max-width:600px){
-    .other-row{ flex-direction:column; gap:4px; }
-    .other-row .desc{ text-align:left; }
-  }
+  /* ---------- growth/advanced mini grid ---------- */
+  .fw-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:8px; }
+  @media (max-width:860px){ .fw-grid{ grid-template-columns:1fr; } }
+  .fw-card{ background:var(--bg-raised); border:1px solid var(--card-border); border-radius:16px; padding:20px; position:relative; }
+  .fw-card .badge{ position:absolute; top:18px; right:18px; font-size:10.5px; font-weight:700; letter-spacing:.05em; text-transform:uppercase; padding:3px 9px; border-radius:999px; }
+  .badge.growth{ background:rgba(224,179,65,0.14); color:var(--warn); }
+  .badge.advanced{ background:rgba(94,200,192,0.14); color:var(--data); }
+  .fw-card h3{ font-size:15.5px; margin:14px 0 8px; padding-right:70px; }
+  .fw-card p{ font-size:13.5px; color:var(--fg-muted); }
 
-  /* ---- CTA ---- */
-  .cta{
-    text-align:center; padding-block:64px;
-    display:flex; flex-direction:column; align-items:center; gap:18px;
-  }
-  .cta h2{ font-size:clamp(2rem,5.4vw,3rem); max-width:20ch; }
-  .cta p{ max-width:46ch; color:var(--ink-soft); font-size:1.02rem; line-height:1.55; }
+  /* ---------- process ---------- */
+  .process{ display:grid; grid-template-columns:repeat(3,1fr); gap:28px; }
+  @media (max-width:760px){ .process{ grid-template-columns:1fr; } }
+  .step .num{ font-family:var(--font-display); font-size:13px; color:var(--accent); font-weight:700; }
+  .step h3{ font-size:19px; margin-top:10px; }
+  .step p{ font-size:14.5px; color:var(--fg-muted); margin-top:8px; }
 
-  footer{
-    border-top:1px solid var(--border);
-    padding-block:26px 40px;
-    display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap;
-    font-size:0.86rem; color:var(--ink-soft);
-  }
-  footer .f-brand{ display:flex; align-items:center; gap:8px; margin-bottom:6px; }
-  footer .f-right{ text-align:right; font-family:"JetBrains Mono",monospace; font-size:0.8rem; }
-  footer a{ text-decoration:none; }
-  footer a:hover{ color:var(--accent); }
+  /* ---------- benefits 6-grid ---------- */
+  .benefit-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:28px 24px; }
+  @media (max-width:760px){ .benefit-grid{ grid-template-columns:1fr 1fr; } }
+  @media (max-width:480px){ .benefit-grid{ grid-template-columns:1fr; } }
+  .benefit{ padding:14px; margin:-14px; border-radius:14px; transition:background .18s ease, transform .18s ease; }
+  .benefit:hover{ background:var(--bg-raised); transform:translateY(-2px); }
+  .benefit h4{ font-size:15px; font-weight:600; display:flex; align-items:center; gap:9px; }
+  .benefit p{ font-size:13.5px; color:var(--fg-muted); margin-top:8px; }
 
-  @media (max-width:460px){
-    body{ padding-inline:14px; }
-    .bleed{ margin-inline:-14px; }
-    footer{ flex-direction:column; }
-    footer .f-right{ text-align:left; }
-  }
+  /* ---------- faq ---------- */
+  .faq{ max-width:760px; margin-inline:auto; }
+  details{ border-bottom:1px solid var(--line); padding:18px 0; }
+  details:first-child{ border-top:1px solid var(--line); }
+  summary{ cursor:pointer; font-weight:600; font-size:15.5px; list-style:none; display:flex; justify-content:space-between; gap:16px; align-items:center; transition:color .18s ease; }
+  summary::-webkit-details-marker{ display:none; }
+  summary:hover{ color:var(--accent); }
+  summary .chev{ flex:none; transition:transform .2s ease, color .18s ease; color:var(--fg-faint); }
+  summary:hover .chev{ color:var(--accent); }
+  details[open] summary .chev{ transform:rotate(45deg); }
+  details p{ color:var(--fg-muted); font-size:14.5px; margin-top:12px; max-width:62ch; }
+
+  /* ---------- closing ---------- */
+  .closing{ text-align:center; }
+  .closing h2{ font-size:clamp(28px,4vw,42px); max-width:16ch; margin:16px auto 0; }
+  .closing .sub{ color:var(--fg-muted); margin-top:14px; max-width:48ch; margin-inline:auto; }
+  .closing .btn{ margin-top:26px; }
+  .closing .trust{ margin-top:16px; font-size:12.5px; color:var(--fg-faint); }
+
+  /* ---------- footer ---------- */
+  footer{ padding-block:40px; }
+  .foot-grid{ display:flex; justify-content:space-between; gap:24px; flex-wrap:wrap; }
+  .foot-left p{ color:var(--fg-muted); font-size:13.5px; max-width:36ch; margin-top:10px; }
+  .foot-cols{ display:flex; gap:56px; }
+  .foot-col h5{ font-size:12px; color:var(--fg-faint); text-transform:uppercase; letter-spacing:.05em; font-weight:600; margin-bottom:12px; }
+  .foot-col a, .foot-col span{ display:block; font-size:13.5px; color:var(--fg-muted); margin-bottom:9px; }
+  .foot-col a:hover{ color:var(--fg); }
+  .copy-row{ display:flex; align-items:center; gap:8px; }
+  .copy-btn{ background:none; border:1px solid var(--line); color:var(--fg-muted); border-radius:8px; padding:3px 8px; font-size:11px; cursor:pointer; }
+  .copy-btn:hover{ border-color:var(--fg-muted); color:var(--fg); }
+  .foot-bottom{ margin-top:36px; padding-top:20px; border-top:1px solid var(--line); font-size:12.5px; color:var(--fg-faint); }
+  @media (max-width:640px){ .foot-grid{ flex-direction:column; } .foot-cols{ gap:36px; } }
+
+  [data-reveal]{ opacity:0; transform:translateY(14px); transition:opacity .6s ease, transform .6s ease; }
+  [data-reveal].in{ opacity:1; transform:none; }
+  @media (prefers-reduced-motion: reduce){ [data-reveal]{ opacity:1; transform:none; transition:none; } }
 </style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
 </head>
 <body>
+<header class="nav">
+  <div class="nav-inner wrap">
+    <div class="brand"><span class="mark">N</span> Nudge</div>
+    <nav class="links">
+      <a href="#frameworks">Frameworks</a>
+      <a href="#how">Process</a>
+      <a href="#results">Results</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="https://calendly.com/ahmed-nudgeworkflow" target="_blank" rel="noopener">Book a Call</a>
+  </div>
+</header>
 
-<div class="navbar">
-  <nav class="pill wrap">
-    <div class="nav-brand">
-      <span class="brand-mark" aria-hidden="true">N</span>
-      <span class="brand-word">Nudge</span>
-      <span class="sub">missed-call recovery for trades</span>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap inner">
+    <span class="eyebrow"><span class="dot"></span> Missed Calls × Weekly Reports</span>
+    <h1>Every missed call is a job you just handed to your competitor.</h1>
+    <p class="sub">Nudge answers missed and after-hours calls with an instant text-back and booking link — live in about 14 days, built from real workflow audits across trades, healthcare, auto, and property.</p>
+    <div class="ctas">
+      <a class="btn btn-primary" href="https://calendly.com/ahmed-nudgeworkflow" target="_blank" rel="noopener">Book Your Free Leak Review →</a>
+      <a class="btn btn-ghost" href="#frameworks">See How It Works</a>
     </div>
-    <div class="nav-links" id="navLinks">
-      <a href="#offer">The Offer</a>
-      <a href="#how">How It Works</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#faq">FAQ</a>
-    </div>
-    <a class="nav-cta" href="https://calendly.com/ahmed-nudgeworkflow">Book a Call</a>
-    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
-      <span></span><span></span><span></span>
-    </button>
-  </nav>
-</div>
+    <p class="microcopy">Free, no-pitch Revenue Leak Review · No contract to start</p>
+    <div class="signal-sphere" aria-hidden="true"></div>
+  </div>
+</section>
 
-<div class="wrap">
-
-  <section class="hero">
-    <div>
-      <div class="hero-eyebrow-row">
-        <span class="chip">Built for US trade businesses</span>
-        <span class="chip">Free Hours &amp; Revenue Leak Review</span>
-      </div>
-      <h1>Every missed call is a job you just handed<br><span class="line2">to your competitor.</span></h1>
-      <p class="hero-sub">Nudge answers missed and after-hours calls with an instant text-back and a booking link — live in 14 days. Built for HVAC, plumbing, and the trades that still run on phone and dispatch.</p>
-      <div class="hero-row">
-        <a class="btn" href="https://calendly.com/ahmed-nudgeworkflow">Book Your Free Leak Review →</a>
-        <a class="btn ghost" href="#how">See How It Works</a>
-      </div>
-    </div>
-    <div class="hero-phone-card hard">
-      <span class="eyebrow">Live example</span>
-      <div class="phone">
-        <div class="phone-screen">
-          <div class="phone-meta">Text message · Fri 6:41 PM</div>
-          <div class="bubble them">Hi, saw you had an opening for a leak repair — called but it went to voicemail</div>
-          <div class="bubble us">Sorry we missed you! We can get a tech out tomorrow at 9am — reply YES to lock it in.</div>
-          <div class="bubble-time">sent in 38 sec</div>
-          <div class="bubble them">YES</div>
-          <div class="bubble us">Booked ✓ — Sarah will text 30 min before arrival.</div>
-        </div>
-      </div>
-      <p class="hero-phone-caption"><b>This reply goes out automatically</b> — even after hours, even if no one's near the phone.</p>
-    </div>
-  </section>
-
-  <div class="marquee-band bleed">
-    <div class="wrap">
-      <p class="eyebrow marquee-label">Built from real workflow audits across</p>
-      <div class="marquee">
-        <div class="marquee-track" id="marquee-track">
-          <span class="trade-chip primary">HVAC &amp; Refrigeration</span>
-          <span class="trade-chip primary">Plumbing</span>
-          <span class="trade-chip primary">Auto Repair</span>
-          <span class="trade-chip primary">Landscaping</span>
-          <span class="trade-chip primary">Electrical</span>
-          <span class="trade-chip">Property Management</span>
-          <span class="trade-chip">Moving &amp; Logistics</span>
-          <span class="trade-chip">Pest Control</span>
-          <span class="trade-chip">Residential Cleaning</span>
-          <span class="trade-chip">Veterinary Care</span>
-          <span class="trade-chip">Real Estate</span>
-          <span class="trade-chip">Dental &amp; Wellness</span>
-          <span class="trade-chip">Bookkeeping &amp; CPA</span>
-        </div>
-      </div>
+<!-- TRUST STRIP -->
+<section>
+  <div class="wrap">
+    <p class="strip-label">Built from real workflow audits across</p>
+    <div class="chips">
+      <span class="chip">HVAC &amp; Refrigeration</span>
+      <span class="chip">Plumbing</span>
+      <span class="chip">Auto Repair</span>
+      <span class="chip">Landscaping</span>
+      <span class="chip">Electrical</span>
+      <span class="chip">Property Management</span>
+      <span class="chip">Pest Control</span>
+      <span class="chip">Residential Cleaning</span>
+      <span class="chip">Veterinary Care</span>
+      <span class="chip">Real Estate</span>
+      <span class="chip">Dental &amp; Wellness</span>
+      <span class="chip">Bookkeeping &amp; CPA</span>
     </div>
   </div>
+</section>
 
-  <section>
-    <div class="section-head center">
-      <span class="eyebrow">Why Nudge</span>
-      <h2>What you get from day one.</h2>
+<!-- FRAMEWORKS -->
+<section id="frameworks">
+  <div class="wrap">
+    <div class="section-head center" data-reveal>
+      <span class="eyebrow"><span class="dot"></span> Frameworks</span>
+      <h2>Built to answer. Designed to book.</h2>
+      <p>Each framework fixes one specific place calls and messages go cold. Start with one, add the rest as you grow.</p>
     </div>
-    <div class="why-grid">
-      <div class="why-card hard">
-        <div class="why-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M4 5h16v10H8l-4 4V5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
-        <h3>Never lose a call</h3>
-        <p>Missed and after-hours calls get an instant text-back — usually inside a minute — so the caller doesn't try the next shop.</p>
-      </div>
-      <div class="why-card hard">
-        <div class="why-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M13 3 5 14h5l-1 7 9-12h-5l1-6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
-        <h3>Live in 14 days</h3>
-        <p>No big IT project and no new dashboard to babysit — it sits inside how you already answer calls and book jobs.</p>
-      </div>
-      <div class="why-card hard">
-        <div class="why-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.6"/><path d="M12 8v4l3 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
-        <h3>Free, no-pitch Leak Review</h3>
-        <p>A 30-minute look at what's actually leaking before anything is built or billed. Ends in a scoped quote, not a hard sell.</p>
-      </div>
-      <div class="why-card hard">
-        <div class="why-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M4 20V10M11 20V4M18 20v-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
-        <h3>A weekly report, not a black box</h3>
-        <p>Calls recovered and jobs booked, landing in your inbox every week — proof it's working, not just a promise.</p>
-      </div>
-    </div>
-  </section>
 
-  <section id="offer">
-    <div class="section-head">
-      <span class="eyebrow">The Offer</span>
-      <h2>Missed-Call Recovery, live in 14 days</h2>
-      <p>A fixed-scope fix for the single most common leak we find in every audit: the phone.</p>
-    </div>
-    <div class="offer-wrap">
-      <span class="offer-ribbon">Now booking design partners</span>
-      <div class="offer-card hard">
-        <div>
-          <h3>What's included</h3>
-          <ul class="offer-list">
-            <li><span class="mark ok">✓</span><span>Instant text-back on missed and after-hours calls</span></li>
-            <li><span class="mark ok">✓</span><span>A booking link, or a handoff straight to your dispatcher</span></li>
-            <li><span class="mark ok">✓</span><span>A review-request follow-up after the job is done</span></li>
-            <li><span class="mark ok">✓</span><span>A weekly report showing calls recovered and jobs booked</span></li>
-          </ul>
+    <!-- Block 1 — Missed-Call Recovery -->
+    <div class="fw-block" data-reveal>
+      <div class="fw-media">
+        <div class="device-head">
+          <span>Missed call — (916) 555-0142</span>
+          <button class="replay-btn" id="replay-sms" type="button" aria-label="Replay the conversation">
+            <svg width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9M13.5 2v3.5H10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Replay
+          </button>
         </div>
-        <div class="offer-side">
-          <span class="eyebrow">Starting at</span>
-          <div class="offer-price">$1,500 <span class="per">setup</span></div>
-          <div class="offer-price" style="font-size:1.2rem;">+ $400<span class="per">/mo</span></div>
-          <a class="btn" style="margin-top:16px; width:100%; justify-content:center;" href="https://calendly.com/ahmed-nudgeworkflow">Book the Leak Review</a>
-          <p class="fine">Starts with a free 30-minute Hours &amp; Revenue Leak Review — no pitch, just a look at what's happening on your line.</p>
+        <div id="sms-thread">
+          <div class="bubble out" data-msg>Sorry we missed you! Want to grab a spot on the schedule? Reply YES and we'll text you times. 🔧</div>
+          <div class="bubble" data-msg>YES — anytime after 3pm works</div>
+          <div class="bubble out" data-msg>You're booked for Thursday 3:30pm. Sarah will text ~30 min before she arrives.</div>
+        </div>
+        <div class="signal-row">
+          <svg width="20" height="20" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="10" stroke="#6fcf97" stroke-width="1.6"/><path d="M6 11.5l3.2 3.2L16 8" stroke="#6fcf97" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="txt">Reply sent in <b>38 seconds</b> — even after hours.</span>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="section-head">
-      <span class="eyebrow">Do the math</span>
-      <h2>What's a missed call actually costing you?</h2>
-      <p>Move the sliders to your own numbers.</p>
-    </div>
-    <div class="roi-card hard">
-      <div class="roi-inputs">
-        <div class="roi-field">
-          <div class="roi-field-label"><span>Missed calls / week</span><span class="val" id="roiCallsVal">15</span></div>
-          <input type="range" id="roiCalls" min="1" max="60" value="15">
-        </div>
-        <div class="roi-field">
-          <div class="roi-field-label"><span>Would've booked</span><span class="val" id="roiRateVal">30%</span></div>
-          <input type="range" id="roiRate" min="5" max="80" value="30">
-        </div>
-        <div class="roi-field">
-          <div class="roi-field-label"><span>Average ticket size</span><span class="val" id="roiTicketVal">$450</span></div>
-          <input type="range" id="roiTicket" min="100" max="5000" step="50" value="450">
-        </div>
-      </div>
-      <div class="roi-output">
-        <span class="roi-label">At risk, weekly</span>
-        <span class="roi-big" id="roiWeekly">$2,025</span>
-        <p class="roi-sub"><span id="roiMonthly">≈ $8,770</span>/month if nothing changes</p>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="section-head">
-      <span class="eyebrow">Sound familiar?</span>
-      <h2>The same patterns, every audit.</h2>
-      <p>Missed calls are the most common leak — but rarely the only one.</p>
-    </div>
-    <div class="compare">
-      <div class="compare-card hard">
-        <h3>Right now</h3>
-        <div class="compare-row"><span class="mark x">✕</span><span>A missed call is a missed job.</span></div>
-        <div class="compare-row"><span class="mark x">✕</span><span>Every quote takes 20 minutes of manual typing.</span></div>
-        <div class="compare-row"><span class="mark x">✕</span><span>You're the only one who knows how anything actually works.</span></div>
-        <div class="compare-row"><span class="mark x">✕</span><span>Reports mean a weekend rebuilding a spreadsheet.</span></div>
-      </div>
-      <div class="compare-card fix hard">
-        <h3>With Nudge</h3>
-        <div class="compare-row"><span class="mark ok">✓</span><span>Every call gets answered or texted back within minutes.</span></div>
-        <div class="compare-row"><span class="mark ok">✓</span><span>Quotes and invoices draft themselves from the job details.</span></div>
-        <div class="compare-row"><span class="mark ok">✓</span><span>The fix is documented and automated — it outlives you.</span></div>
-        <div class="compare-row"><span class="mark ok">✓</span><span>Reports build themselves and land in your inbox, weekly.</span></div>
-      </div>
-    </div>
-  </section>
-
-  <div class="deep-shell bleed" id="automate">
-    <div class="wrap" style="padding-inline:20px;">
-      <section>
-        <div class="section-head center">
-          <span class="eyebrow">Beyond the phone</span>
-          <h2>Once the calls are covered, the rest follows.</h2>
-          <p>Missed-Call Recovery is the starting point. These are the other workflows we build once it's live.</p>
-        </div>
-        <div class="svc-grid">
-          <div class="svc">
-            <div class="svc-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"><path d="M4 5h16v10H8l-4 4V5Z" stroke="var(--deep-fg)" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
-            <span class="tag">01 — Core</span>
-            <h3>Customer Service Automation</h3>
-            <p>Handle repetitive inquiries, bookings, and follow-ups automatically, without losing the personal touch.</p>
-          </div>
-          <div class="svc">
-            <div class="svc-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"><rect x="4" y="5" width="16" height="15" rx="2" stroke="var(--deep-fg)" stroke-width="1.6"/><path d="M4 9.5h16M8 3v3.5M16 3v3.5" stroke="var(--deep-fg)" stroke-width="1.6" stroke-linecap="round"/></svg></div>
-            <span class="tag">02 — Core</span>
-            <h3>Scheduling &amp; Operations</h3>
-            <p>Automate scheduling, reminders, and routine coordination so nothing falls through the cracks.</p>
-          </div>
-          <div class="svc">
-            <div class="svc-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"><path d="M4 20V10M11 20V4M18 20v-7" stroke="var(--deep-fg)" stroke-width="1.8" stroke-linecap="round"/></svg></div>
-            <span class="tag">03 — Core</span>
-            <h3>Reporting &amp; Data</h3>
-            <p>Turn manual spreadsheet work into automatic reports you can trust and act on.</p>
-            <a class="demo-link" href="https://claude.ai/artifact/UY5Khq8LJMsRNHygJ9ZXh3" target="_blank" rel="noopener">See it in action →</a>
-          </div>
-          <div class="svc growth">
-            <div class="svc-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="7" r="3.4" stroke="var(--deep-fg-soft)" stroke-width="1.6"/><path d="M4 20c0-4 3-6.5 7-6.5s7 2.5 7 6.5" stroke="var(--deep-fg-soft)" stroke-width="1.6" stroke-linecap="round"/><path d="M17 9l2.2 2.2L23 7" stroke="var(--deep-fg-soft)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-            <span class="tag">04 — Growth</span>
-            <h3>Lead Generation</h3>
-            <p>Public permits, reviews, and local signals turned into a qualified pipeline of new customers — delivered, not just found.</p>
-            <a class="demo-link" href="https://claude.ai/artifact/7qepLV3hZJjEjuNWSitj9N" target="_blank" rel="noopener">See it in action →</a>
-          </div>
-          <div class="svc advanced">
-            <div class="svc-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"><path d="M12 3a4 4 0 0 0-4 4v4a4 4 0 0 0 8 0V7a4 4 0 0 0-4-4Z" stroke="var(--deep-fg-soft)" stroke-width="1.6"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4" stroke="var(--deep-fg-soft)" stroke-width="1.6" stroke-linecap="round"/></svg></div>
-            <span class="tag">05 — Advanced</span>
-            <h3>AI Voice Agents</h3>
-            <p>Custom-trained voice agents for lead intake, booking, and FAQs — answering calls your team can't get to.</p>
-          </div>
-          <div class="svc advanced">
-            <div class="svc-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"><path d="M4 18l4.5-6 4 4L20 6" stroke="var(--deep-fg-soft)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 6h6v6" stroke="var(--deep-fg-soft)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-            <span class="tag">06 — Advanced</span>
-            <h3>Predictive Analytics</h3>
-            <p>Forward-looking dashboards that flag trends and support decisions before problems hit.</p>
-          </div>
-        </div>
-      </section>
-    </div>
-  </div>
-
-  <section id="how">
-    <div class="section-head">
-      <span class="eyebrow">How It Works</span>
-      <h2>Three steps, in order.</h2>
-    </div>
-    <div class="steps">
-      <div class="step hard">
-        <span class="step-num">1</span>
-        <h3>Free Leak Review</h3>
-        <p>A 30-minute, no-pitch look at what's actually leaking on your phone and schedule — and what's worth fixing first.</p>
-      </div>
-      <div class="step hard">
-        <span class="step-num">2</span>
-        <h3>We Build It</h3>
-        <p>Missed-Call Recovery goes live in about 14 days. A bigger fix gets scoped and quoted from the review, no surprises.</p>
-      </div>
-      <div class="step hard">
-        <span class="step-num">3</span>
-        <h3>Weekly Report</h3>
-        <p>Calls recovered and jobs booked land in your inbox every week. Ongoing support is optional, never required.</p>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="section-head center">
-      <span class="eyebrow">Now Booking</span>
-      <h2>Become one of the first 3 design partners</h2>
-    </div>
-    <div class="partner-card hard">
-      <p>Nudge is just getting started, so the first 3 customers get founding-partner terms in exchange for helping prove it out: setup waived, your first month free, and real numbers you're comfortable us sharing.</p>
-      <div class="partner-terms">
-        <span class="chip">Setup waived</span>
-        <span class="chip">Month one free</span>
-        <span class="chip">$400/mo after, 90-day term</span>
-        <span class="chip">2 referral intros</span>
-      </div>
-      <a class="btn" href="https://calendly.com/ahmed-nudgeworkflow">Apply via the Leak Review →</a>
-    </div>
-  </section>
-
-  <section id="who">
-    <div class="section-head">
-      <span class="eyebrow">Who's Behind It</span>
-      <h2>No sales team. No handoff.</h2>
-    </div>
-    <div class="founder hard">
-      <div class="founder-avatar">AF</div>
       <div>
-        <div class="founder-name">Ahmed</div>
-        <div class="founder-role">Founder, Nudge</div>
-        <p class="founder-bio">Nudge is built and run by one person — a background spanning tech, operations, and marketing, spent looking at the same problem from both sides of the workflow. Every Leak Review, every build, and every check-in is with me directly, not a rotating account team.</p>
-        <div class="founder-points">
-          <span class="chip">I run every Leak Review myself</span>
-          <span class="chip">You always know who built your fix</span>
-          <span class="chip">No contract to start</span>
-          <span class="chip">Live in 14 days, not months</span>
+        <span class="fw-tag">Core framework</span>
+        <h3>Missed-Call Recovery</h3>
+        <p style="color:var(--fg-muted);margin-top:10px;font-size:14.5px;">Turns a missed or after-hours call into a booked job automatically — no new software for your team to run.</p>
+        <div class="fw-feat">
+          <div class="f"><h4>Instant Text-Back</h4><p>Usually out within a minute, any hour.</p></div>
+          <div class="f"><h4>Booking Link</h4><p>Or a live dispatcher hand-off, your choice.</p></div>
+          <div class="f"><h4>Review Follow-Up</h4><p>Asks for a review once the job's done.</p></div>
+          <div class="f"><h4>Weekly Report</h4><p>What fired, what it caught, plain language.</p></div>
+        </div>
+        <div class="fw-price-row">
+          <a class="btn btn-primary btn-sm" href="https://calendly.com/ahmed-nudgeworkflow" target="_blank" rel="noopener">Book the Leak Review →</a>
         </div>
       </div>
     </div>
-  </section>
 
-  <section id="pricing">
-    <div class="section-head">
-      <span class="eyebrow">Pricing</span>
-      <h2>Start with Missed-Call Recovery. Grow from there.</h2>
-      <p>Missed-Call Recovery is $1,500 setup + $400/mo — details above. Everything else is scoped after your free Leak Review, once we actually know what's worth building.</p>
-    </div>
-    <div class="other-services hard">
-      <div class="other-row"><span class="name">Workflow Audit</span><span class="desc">Broader assessment + roadmap, for teams that want the full picture first — $2,000–$5,000</span></div>
-      <div class="other-row"><span class="name">Implementation</span><span class="desc">Build &amp; deploy one workflow, with training <a class="demo-link" href="https://claude.ai/artifact/TYWgDiJwdc5ji81L3513Nd" target="_blank" rel="noopener">— see it in action →</a></span></div>
-      <div class="other-row"><span class="name">AI Voice Agent</span><span class="desc">Custom voice agent for booking, intake, or FAQs <a class="demo-link" href="https://claude.ai/artifact/2UBTk2BrdmhKpYRWJcSDAb" target="_blank" rel="noopener">— see it in action →</a></span></div>
-      <div class="other-row"><span class="name">Predictive Dashboard</span><span class="desc">Forecasting &amp; decision-support build <a class="demo-link" href="https://claude.ai/artifact/4wWfkrLhe1VGGSBct1TpF3" target="_blank" rel="noopener">— see it in action →</a></span></div>
-      <div class="other-row"><span class="name">Lead Generation</span><span class="desc">Ongoing sourcing &amp; qualifying, delivered to your pipeline — $750–$2,500/mo <a class="demo-link" href="https://claude.ai/artifact/7qepLV3hZJjEjuNWSitj9N" target="_blank" rel="noopener">— see it in action →</a></span></div>
-      <div class="other-row"><span class="name">Ongoing Support</span><span class="desc">Monitoring, updates, quarterly check-ins — $500–$3,000/mo</span></div>
-      <div class="price-foot">The first 3 design partners get setup waived and month one free — see Design Partners above. All prices in USD.</div>
-    </div>
-  </section>
-
-  <section id="faq">
-    <div class="section-head">
-      <span class="eyebrow">Before You Book</span>
-      <h2>Questions, answered straight.</h2>
-    </div>
-    <div class="faq">
-      <details class="faq-item hard">
-        <summary>How is Missed-Call Recovery different from the Workflow Audit?<span class="plus">+</span></summary>
-        <p>Missed-Call Recovery is a fixed-scope, 14-day build aimed at one specific leak — the phone. The Workflow Audit is for teams that want a broader look at everything before deciding what to fix first. Most people start with the free Leak Review either way; it tells us which one actually fits.</p>
-      </details>
-      <details class="faq-item hard">
-        <summary>Do I need to sign a long-term contract?<span class="plus">+</span></summary>
-        <p>No. Every engagement starts with a free Hours &amp; Revenue Leak Review — a quick look at where your time and calls are going. You decide whether to move forward after that, one project at a time.</p>
-      </details>
-      <details class="faq-item hard">
-        <summary>What if the automation breaks or stops working?<span class="plus">+</span></summary>
-        <p>Ongoing Support is optional but available — monitoring, updates, and quarterly check-ins so a fix doesn't quietly rot after launch. Even without a support plan, every build comes with documentation your team can hand to anyone.</p>
-      </details>
-      <details class="faq-item hard">
-        <summary>How long does it actually take to go live?<span class="plus">+</span></summary>
-        <p>Missed-Call Recovery is built to go live in about 14 days after the review. A larger single-workflow build usually takes 2–4 weeks, depending on how many systems it touches — you get a straight timeline before any work starts.</p>
-      </details>
-      <details class="faq-item hard">
-        <summary>What if the review finds nothing worth fixing?<span class="plus">+</span></summary>
-        <p>Then I'll tell you that. You'll have had an honest 30 minutes, not a sales pitch dressed up as a diagnosis. Hasn't happened yet — but that's the deal either way.</p>
-      </details>
-      <details class="faq-item hard">
-        <summary>Do you only work with the trades listed above?<span class="plus">+</span></summary>
-        <p>HVAC, plumbing, auto repair, landscaping, and electrical are where most of the work is focused right now — not a hard boundary. If your business runs on repeatable calls, bookings, and paperwork, it's worth a conversation.</p>
-      </details>
-      <details class="faq-item hard">
-        <summary>Is this just a ChatGPT wrapper?<span class="plus">+</span></summary>
-        <p>No. Some fixes use AI where it earns its keep — drafting replies, summarizing calls. A lot of them are plain automation — a text that sends on schedule, a form that files itself. You get whichever is more reliable, not whichever is trendier.</p>
-      </details>
-      <details class="faq-item hard">
-        <summary>Do you work with clients outside the US?<span class="plus">+</span></summary>
-        <p>The current focus is US service businesses, but every engagement happens remotely over calls and screen-shares, so it can work outside the US too — ask on the Leak Review call. Pricing is quoted in USD regardless of location.</p>
-      </details>
-    </div>
-  </section>
-
-  <section class="cta">
-    <span class="chip">Free · No obligation</span>
-    <h2>Let's find out what a missed call is costing you.</h2>
-    <p>One short call. We look at where the calls and time are actually going, and tell you straight whether it's worth fixing.</p>
-    <a class="btn" href="https://calendly.com/ahmed-nudgeworkflow">Book Your Free Leak Review →</a>
-  </section>
-
-  <footer>
-    <div>
-      <div class="f-brand">
-        <span class="brand-mark sm" aria-hidden="true">N</span>
-        <span class="brand-word sm">Nudge</span>
+    <!-- Block 2 — Customer Service Automation -->
+    <div class="fw-block rev" data-reveal>
+      <div class="fw-media">
+        <div class="device-head"><span>Live chat</span><b>Online</b></div>
+        <div class="chat-scroll" id="chat-thread">
+          <div class="bubble">Hey — do you have anything open this weekend for a drain cleaning?</div>
+          <div class="bubble out">We do — Saturday 9am or 1pm both open. Want me to hold one?</div>
+          <div class="bubble">1pm please 👍</div>
+        </div>
+        <form class="chat-compose" id="chat-form">
+          <input type="text" id="chat-input" placeholder="Try asking about pricing, hours…" maxlength="140" autocomplete="off">
+          <button type="submit" aria-label="Send">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 8l12-5.5L9.5 14l-1.8-5.2L2 8z" stroke="#141414" stroke-width="1.3" stroke-linejoin="round"/></svg>
+          </button>
+        </form>
+        <div class="signal-row"><span class="txt">Replies instantly, <b>in your own voice</b> — try it above.</span></div>
       </div>
-      Give your business its hours back — starting with every phone that rings.
+      <div>
+        <span class="fw-tag">Core framework</span>
+        <h3>Customer Service Automation</h3>
+        <p style="color:var(--fg-muted);margin-top:10px;font-size:14.5px;">Routine replies, FAQs, and status updates, handled automatically without sounding canned.</p>
+        <div class="fw-feat">
+          <div class="f"><h4>Human-Like Replies</h4><p>Matches your tone, not a generic script.</p></div>
+          <div class="f"><h4>Context Retention</h4><p>Remembers the thread, not just the message.</p></div>
+          <div class="f"><h4>Always-On Coverage</h4><p>Nights, weekends, and lunch rushes included.</p></div>
+          <div class="f"><h4>Performance Tracking</h4><p>Volume and response time, in the weekly report.</p></div>
+        </div>
+      </div>
     </div>
-    <div class="f-right">
-      <a href="mailto:ahmed@nudgeworkflow.com">ahmed@nudgeworkflow.com</a><br>
-      nudgeworkflow.com<br>
-      <a href="https://calendly.com/ahmed-nudgeworkflow">calendly.com/ahmed-nudgeworkflow</a>
-    </div>
-  </footer>
 
-</div>
+    <!-- Block 3 — Scheduling & Workflow Automation -->
+    <div class="fw-block" data-reveal>
+      <div class="fw-media">
+        <div class="node-diagram">
+          <div class="node hub" style="top:40%;left:38%;">Nudge</div>
+          <div class="node" data-node="calendar" style="top:6%;left:4%;">📅 Calendar</div>
+          <div class="node" data-node="crm" style="top:6%;left:58%;">🗂 CRM</div>
+          <div class="node" data-node="sms" style="top:70%;left:4%;">💬 SMS</div>
+          <div class="node" data-node="email" style="top:70%;left:58%;">✉️ Email</div>
+          <svg width="100%" height="100%" style="position:absolute;inset:0;pointer-events:none;" viewBox="0 0 300 220">
+            <line class="node-line" data-line="calendar" x1="150" y1="100" x2="60" y2="40"/>
+            <line class="node-line" data-line="crm" x1="150" y1="100" x2="220" y2="40"/>
+            <line class="node-line" data-line="sms" x1="150" y1="100" x2="60" y2="170"/>
+            <line class="node-line" data-line="email" x1="150" y1="100" x2="220" y2="170"/>
+          </svg>
+        </div>
+        <p class="node-caption" id="node-caption">Hover or tap a connection to see what Nudge keeps in sync.</p>
+      </div>
+      <div>
+        <span class="fw-tag">Core framework</span>
+        <h3>Scheduling &amp; Workflow Automation</h3>
+        <p style="color:var(--fg-muted);margin-top:10px;font-size:14.5px;">Booking, reminders, and hand-offs that don't wait on someone picking up the phone.</p>
+        <div class="fw-feat">
+          <div class="f"><h4>Seamless Integrations</h4><p>Connects your calendar, CRM, and messages.</p></div>
+          <div class="f"><h4>Custom Triggers</h4><p>Runs actions automatically on real events.</p></div>
+          <div class="f"><h4>Time Saved</h4><p>No more re-typing the same thing twice.</p></div>
+          <div class="f"><h4>Unified View</h4><p>One place to see every job in motion.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Block 4 — Weekly Report Dashboard -->
+    <div class="fw-block rev" data-reveal>
+      <div class="fw-media">
+        <div class="week-toggle" id="week-toggle" role="tablist" aria-label="Sample week to view">
+          <button type="button" class="active" data-week="this">This week</button>
+          <button type="button" data-week="last">Last week</button>
+        </div>
+        <p class="sample-tag">Sample data — illustrative</p>
+        <div class="stat-grid" id="fw-stat-grid">
+          <div class="stat-tile"><div class="k">Calls Answered</div><div class="v" data-this="47" data-last="33">47</div></div>
+          <div class="stat-tile"><div class="k">Bookings Recovered</div><div class="v" data-this="14" data-last="10">14</div></div>
+          <div class="stat-tile"><div class="k">Avg. Response Time</div><div class="v" data-this="41s" data-last="58s">41s</div></div>
+          <div class="stat-tile"><div class="k">Hours Saved</div><div class="v" data-this="6.5" data-last="4.5">6.5</div></div>
+        </div>
+      </div>
+      <div>
+        <span class="fw-tag">Core framework</span>
+        <h3>Weekly Report Dashboard</h3>
+        <p style="color:var(--fg-muted);margin-top:10px;font-size:14.5px;">Every call, text, and job in one plain-language view — not a dashboard you have to learn.</p>
+        <div class="fw-feat">
+          <div class="f"><h4>Unified Intelligence</h4><p>Every channel's activity in one place.</p></div>
+          <div class="f"><h4>Real-Time Insights</h4><p>Know what happened without asking.</p></div>
+          <div class="f"><h4>Total Control</h4><p>Pause, adjust, or escalate anything yourself.</p></div>
+          <div class="f"><h4>Plain-Language Summary</h4><p>Written like a person explaining it to you.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMMAND CENTER -->
+<section>
+  <div class="wrap">
+    <div class="section-head center" data-reveal>
+      <span class="eyebrow"><span class="dot"></span> Weekly report</span>
+      <h2>Your business, made visible.</h2>
+      <p>No dashboard to log into, no numbers to chase. One plain-language report, every week.</p>
+    </div>
+    <div class="cc-row" data-reveal>
+      <div class="cc-item">
+        <h4>Unified Intelligence</h4>
+        <p>See every call, text, and booked job in one place — not scattered across apps.</p>
+      </div>
+      <div class="cc-item">
+        <h4>Real-Time Insights</h4>
+        <p>Get the week's numbers the moment they happen, not at month's end.</p>
+      </div>
+      <div class="cc-item">
+        <h4>Total Control</h4>
+        <p>Pause, adjust, or hand something back to a human yourself, any time.</p>
+      </div>
+    </div>
+    <div class="fw-media cc-visual" data-reveal style="max-width:640px;margin-inline:auto;">
+      <p class="sample-tag">Sample week — illustrative</p>
+      <div class="stat-grid">
+        <div class="stat-tile"><div class="k">Calls Answered</div><div class="v">47</div></div>
+        <div class="stat-tile"><div class="k">Bookings Recovered</div><div class="v">14</div></div>
+        <div class="stat-tile"><div class="k">Revenue Protected</div><div class="v">$6,300</div></div>
+        <div class="stat-tile"><div class="k">Avg. Response Time</div><div class="v">41s</div></div>
+      </div>
+      <div class="spark">
+        <svg width="100%" height="56" viewBox="0 0 400 56" preserveAspectRatio="none">
+          <polyline fill="none" stroke="#5ec8c0" stroke-width="2" points="0,40 50,34 100,38 150,22 200,28 250,14 300,20 350,8 400,12"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section id="results">
+  <div class="wrap">
+    <div class="section-head center" data-reveal>
+      <span class="eyebrow"><span class="dot"></span> Results</span>
+      <h2>Proof in motion. Clarity in numbers.</h2>
+      <p>Nudge is newly taking on design partners, so there's no client case study to show yet — what you're seeing below is a sample output, built from the same report every client gets from week one.</p>
+    </div>
+    <div class="fw-media" data-reveal style="max-width:640px;margin-inline:auto;">
+      <p class="sample-tag">Sample week — illustrative, not a client result</p>
+      <div class="stat-grid">
+        <div class="stat-tile"><div class="k">Response time, before</div><div class="v">14 min</div></div>
+        <div class="stat-tile"><div class="k">Response time, after</div><div class="v">41 sec</div></div>
+      </div>
+      <div class="spark">
+        <svg width="100%" height="56" viewBox="0 0 400 56" preserveAspectRatio="none">
+          <polyline fill="none" stroke="#5ec8c0" stroke-width="2" points="0,40 50,34 100,38 150,22 200,28 250,14 300,20 350,8 400,12"/>
+        </svg>
+      </div>
+      <p style="font-size:12.5px;color:var(--fg-faint);margin-top:10px;">Response time, tracked the week a workflow goes live.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="how">
+  <div class="wrap">
+    <div class="section-head center" data-reveal>
+      <span class="eyebrow"><span class="dot"></span> Process</span>
+      <h2>The blueprint. Behind every fix.</h2>
+    </div>
+    <div class="process" data-reveal>
+      <div class="step">
+        <span class="num">01</span>
+        <h3>Free Leak Review</h3>
+        <p>30 minutes looking at where calls and time are actually going, and what it's costing you.</p>
+      </div>
+      <div class="step">
+        <span class="num">02</span>
+        <h3>We build it</h3>
+        <p>About 14 days for Missed-Call Recovery; 2–4 weeks for a larger Workflow Audit build.</p>
+      </div>
+      <div class="step">
+        <span class="num">03</span>
+        <h3>Weekly report</h3>
+        <p>You see what fired, what it caught, and what's worth fixing next — in plain language.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section>
+  <div class="wrap">
+    <div class="section-head center" data-reveal>
+      <span class="eyebrow"><span class="dot"></span> Why it works</span>
+      <h2>Every benefit. Backed by design.</h2>
+    </div>
+    <div class="benefit-grid" data-reveal>
+      <div class="benefit"><h4><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="#ff8a4c" stroke-width="1.4"/><path d="M5.2 8.3l1.9 1.9L10.8 6" stroke="#ff8a4c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Never Miss a Job</h4><p>Every missed or after-hours call gets answered automatically.</p></div>
+      <div class="benefit"><h4><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="#ff8a4c" stroke-width="1.4"/><path d="M5.2 8.3l1.9 1.9L10.8 6" stroke="#ff8a4c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Faster Response</h4><p>Replies go out in under a minute, day or night.</p></div>
+      <div class="benefit"><h4><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="#ff8a4c" stroke-width="1.4"/><path d="M5.2 8.3l1.9 1.9L10.8 6" stroke="#ff8a4c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg> One Weekly Report</h4><p>See what happened without digging through anything.</p></div>
+      <div class="benefit"><h4><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="#ff8a4c" stroke-width="1.4"/><path d="M5.2 8.3l1.9 1.9L10.8 6" stroke="#ff8a4c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg> No New Software</h4><p>Runs inside what your team already uses.</p></div>
+      <div class="benefit"><h4><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="#ff8a4c" stroke-width="1.4"/><path d="M5.2 8.3l1.9 1.9L10.8 6" stroke="#ff8a4c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg> No Long Contract</h4><p>Month to month after the initial build. Cancel anytime.</p></div>
+      <div class="benefit"><h4><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="#ff8a4c" stroke-width="1.4"/><path d="M5.2 8.3l1.9 1.9L10.8 6" stroke="#ff8a4c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Grows With You</h4><p>Add lead gen, voice agents, or analytics when you're ready.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head center" data-reveal>
+      <span class="eyebrow"><span class="dot"></span> Before you book</span>
+      <h2>Everything clear. Before the first call.</h2>
+    </div>
+    <div class="faq" data-reveal>
+      <details>
+        <summary>How is Missed-Call Recovery different from the Workflow Audit? <svg class="chev" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></summary>
+        <p>Missed-Call Recovery is one specific, fixed-price fix: it stops missed calls from going cold. The Workflow Audit is a broader look across customer service, scheduling, and reporting, and usually turns up more than one thing worth fixing.</p>
+      </details>
+      <details>
+        <summary>Do I need to sign a long-term contract? <svg class="chev" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></summary>
+        <p>No. There's no contract to start. Design partner slots run a 90-day term; outside of that it's month to month.</p>
+      </details>
+      <details>
+        <summary>What happens if the automation breaks? <svg class="chev" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></summary>
+        <p>Ongoing Support covers monitoring and fixes. It's optional and never required to keep what's already built running.</p>
+      </details>
+      <details>
+        <summary>How long until I'm live? <svg class="chev" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></summary>
+        <p>About 14 days for Missed-Call Recovery. A larger Workflow Audit build usually runs 2–4 weeks depending on scope.</p>
+      </details>
+      <details>
+        <summary>What if the review doesn't find anything worth fixing? <svg class="chev" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></summary>
+        <p>Then I'll say so honestly. The Leak Review isn't a sales call — if there's nothing worth building yet, you'll hear that instead of a pitch.</p>
+      </details>
+      <details>
+        <summary>Is this just a ChatGPT wrapper? <svg class="chev" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></summary>
+        <p>No. Most of what gets built is plain, reliable automation — AI is used where it actually earns its place, not sprinkled on for its own sake.</p>
+      </details>
+      <details>
+        <summary>Do you work with clients outside the US? <svg class="chev" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></summary>
+        <p>The focus is US service businesses and USD pricing, but engagements are delivered remotely — a non-US business is worth a conversation too.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<section class="closing" id="contact">
+  <div class="wrap">
+    <span class="eyebrow"><span class="dot"></span> Let's find out</span>
+    <h2>What is a missed call costing you?</h2>
+    <p class="sub">Give your business its hours back — starting with every phone that rings.</p>
+    <a class="btn btn-primary" href="https://calendly.com/ahmed-nudgeworkflow" target="_blank" rel="noopener">Book Your Free Leak Review →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div class="foot-left">
+      <div class="brand"><span class="mark">N</span> Nudge</div>
+      <p>Give your business its hours back — starting with every phone that rings.</p>
+    </div>
+    <div class="foot-cols">
+      <div class="foot-col">
+        <h5>Navigation</h5>
+        <a href="#frameworks">Frameworks</a>
+        <a href="#how">Process</a>
+        <a href="#results">Results</a>
+      </div>
+      <div class="foot-col">
+        <h5>Support</h5>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+        <div class="copy-row"><span id="email-text">ahmed@nudgeworkflow.com</span><button class="copy-btn" id="copy-email" type="button">Copy</button></div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">© 2026 Nudge. All rights reserved.</div>
+</footer>
 
 <script>
 (function(){
-  // duplicate marquee content for seamless loop
-  var track = document.getElementById('marquee-track');
-  if(track){ track.innerHTML += track.innerHTML; }
+  var els = document.querySelectorAll('[data-reveal]');
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.1 });
+    els.forEach(function(el){ io.observe(el); });
+  } else {
+    els.forEach(function(el){ el.classList.add('in'); });
+  }
 
-  // mobile nav toggle
-  var navToggle = document.getElementById('navToggle');
-  var navLinks = document.getElementById('navLinks');
-  if(navToggle && navLinks){
-    navToggle.addEventListener('click', function(){
-      var isOpen = navLinks.classList.toggle('open');
-      navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  var copyBtn = document.getElementById('copy-email');
+  copyBtn.addEventListener('click', function(){
+    var text = document.getElementById('email-text').textContent;
+    function done(ok){ copyBtn.textContent = ok ? 'Copied' : 'Try ⌘/Ctrl+C'; setTimeout(function(){ copyBtn.textContent = 'Copy'; }, 1600); }
+    function legacyCopy(){
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly',''); ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, text.length);
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch(e){ ok = false; }
+      document.body.removeChild(ta);
+      return ok;
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ done(true); }).catch(function(){ done(legacyCopy()); });
+    } else { done(legacyCopy()); }
+  });
+
+  /* ---- Framework 1: replay the missed-call SMS thread ---- */
+  (function(){
+    var btn = document.getElementById('replay-sms');
+    var thread = document.getElementById('sms-thread');
+    if (!btn || !thread) return;
+    var original = Array.prototype.map.call(thread.querySelectorAll('[data-msg]'), function(el){
+      return { html: el.innerHTML, out: el.classList.contains('out') };
     });
-    navLinks.querySelectorAll('a').forEach(function(a){
-      a.addEventListener('click', function(){
-        navLinks.classList.remove('open');
-        navToggle.setAttribute('aria-expanded', 'false');
+    var playing = false;
+    function typingEl(){
+      var t = document.createElement('div');
+      t.className = 'typing';
+      t.innerHTML = '<span></span><span></span><span></span>';
+      return t;
+    }
+    function play(){
+      if (playing) return;
+      playing = true;
+      btn.classList.add('spin');
+      thread.innerHTML = '';
+      var i = 0;
+      function step(){
+        if (i >= original.length){ playing = false; btn.classList.remove('spin'); return; }
+        var msg = original[i];
+        if (msg.out){
+          var t = typingEl();
+          thread.appendChild(t);
+          setTimeout(function(){
+            t.remove();
+            var b = document.createElement('div');
+            b.className = 'bubble out';
+            b.innerHTML = msg.html;
+            thread.appendChild(b);
+            i++;
+            setTimeout(step, 450);
+          }, 700);
+        } else {
+          setTimeout(function(){
+            var b = document.createElement('div');
+            b.className = 'bubble';
+            b.innerHTML = msg.html;
+            thread.appendChild(b);
+            i++;
+            setTimeout(step, 450);
+          }, 500);
+        }
+      }
+      step();
+    }
+    btn.addEventListener('click', play);
+  })();
+
+  /* ---- Framework 2: a small working chat demo ---- */
+  (function(){
+    var form = document.getElementById('chat-form');
+    var input = document.getElementById('chat-input');
+    var thread = document.getElementById('chat-thread');
+    if (!form || !input || !thread) return;
+    var replies = [
+      { test: /price|cost|how much|\$/i, text: "It starts at $1,500 to set up, then $400/mo after that — want the full breakdown?" },
+      { test: /hour|open|time|weekend|saturday|sunday/i, text: "We're covered nights and weekends too — nothing falls through after hours." },
+      { test: /cancel|contract|lock/i, text: "No contract to start — it's month to month once the build is live." },
+      { test: /human|person|talk to someone/i, text: "Anytime — just ask and I'll loop in the team directly." }
+    ];
+    function reply(text){
+      for (var i = 0; i < replies.length; i++){ if (replies[i].test.test(text)) return replies[i].text; }
+      return "Good question — I'll get you a straight answer and text it right over.";
+    }
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var val = input.value.trim();
+      if (!val) return;
+      var userB = document.createElement('div');
+      userB.className = 'bubble';
+      userB.textContent = val;
+      thread.appendChild(userB);
+      input.value = '';
+      thread.scrollTop = thread.scrollHeight;
+      var t = typingEl2();
+      thread.appendChild(t);
+      thread.scrollTop = thread.scrollHeight;
+      setTimeout(function(){
+        t.remove();
+        var botB = document.createElement('div');
+        botB.className = 'bubble out';
+        botB.textContent = reply(val);
+        thread.appendChild(botB);
+        thread.scrollTop = thread.scrollHeight;
+      }, 850);
+    });
+    function typingEl2(){
+      var t = document.createElement('div');
+      t.className = 'typing';
+      t.innerHTML = '<span></span><span></span><span></span>';
+      return t;
+    }
+  })();
+
+  /* ---- Framework 3: node diagram hover/click highlighting ---- */
+  (function(){
+    var nodes = document.querySelectorAll('.node[data-node]');
+    var lines = document.querySelectorAll('.node-line[data-line]');
+    var caption = document.getElementById('node-caption');
+    if (!nodes.length || !caption) return;
+    var defaultText = caption.textContent;
+    var labels = {
+      calendar: 'Nudge \u21c4 Calendar: new bookings and reschedules sync both ways, instantly.',
+      crm: 'Nudge \u21c4 CRM: every conversation logs to the right contact automatically.',
+      sms: 'Nudge \u21c4 SMS: replies send and receive without leaving your business line.',
+      email: 'Nudge \u21c4 Email: confirmations and follow-ups go out without you typing them.'
+    };
+    function setActive(key){
+      nodes.forEach(function(n){ n.classList.toggle('active', n.dataset.node === key); });
+      lines.forEach(function(l){ l.classList.toggle('active', l.dataset.line === key); });
+      caption.innerHTML = labels[key] || defaultText;
+    }
+    function clearActive(){
+      nodes.forEach(function(n){ n.classList.remove('active'); });
+      lines.forEach(function(l){ l.classList.remove('active'); });
+      caption.textContent = defaultText;
+    }
+    nodes.forEach(function(n){
+      n.addEventListener('mouseenter', function(){ setActive(n.dataset.node); });
+      n.addEventListener('mouseleave', clearActive);
+      n.addEventListener('click', function(){ setActive(n.dataset.node); });
+      n.addEventListener('focus', function(){ setActive(n.dataset.node); });
+      n.addEventListener('blur', clearActive);
+      n.setAttribute('tabindex', '0');
+    });
+  })();
+
+  /* ---- Framework 4: this-week / last-week toggle ---- */
+  (function(){
+    var toggle = document.getElementById('week-toggle');
+    if (!toggle) return;
+    var tiles = document.querySelectorAll('#fw-stat-grid .v');
+    toggle.querySelectorAll('button').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        toggle.querySelectorAll('button').forEach(function(b){ b.classList.remove('active'); });
+        btn.classList.add('active');
+        var week = btn.dataset.week;
+        tiles.forEach(function(v){
+          v.style.opacity = '0';
+          setTimeout(function(){
+            v.textContent = week === 'last' ? v.dataset.last : v.dataset.this;
+            v.style.opacity = '1';
+          }, 120);
+        });
       });
     });
-  }
-
-  // ROI calculator
-  var calls = document.getElementById('roiCalls');
-  var rate = document.getElementById('roiRate');
-  var ticket = document.getElementById('roiTicket');
-  var callsVal = document.getElementById('roiCallsVal');
-  var rateVal = document.getElementById('roiRateVal');
-  var ticketVal = document.getElementById('roiTicketVal');
-  var weeklyOut = document.getElementById('roiWeekly');
-  var monthlyOut = document.getElementById('roiMonthly');
-
-  function fmt(n){
-    return '$' + Math.round(n).toLocaleString('en-US');
-  }
-  function recalc(){
-    var c = parseFloat(calls.value);
-    var r = parseFloat(rate.value) / 100;
-    var t = parseFloat(ticket.value);
-    callsVal.textContent = c;
-    rateVal.textContent = rate.value + '%';
-    ticketVal.textContent = '$' + parseInt(ticket.value, 10).toLocaleString('en-US');
-    var weekly = c * r * t;
-    var monthly = weekly * 4.33;
-    weeklyOut.textContent = fmt(weekly);
-    monthlyOut.textContent = '≈ ' + fmt(monthly);
-  }
-  [calls, rate, ticket].forEach(function(el){
-    if(el){ el.addEventListener('input', recalc); }
-  });
-  recalc();
+  })();
 })();
 </script>
 </body>
